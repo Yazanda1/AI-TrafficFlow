@@ -1,20 +1,6 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
-
+<!-- Edges of the hello network. IDs match hello.net.xml and the route in hello.rou.xml (E3 E4). -->
 <edges>
-    <edge
-        id="E0"
-        from="n1"
-        to="n2"
-        numLanes="1"
-        speed="13.89"
-    />
-
-    <edge
-        id="E1"
-        from="n2"
-        to="n3"
-        numLanes="1"
-        speed="13.89"
-    />
+    <edge id="E3" from="J6" to="J7" numLanes="1" speed="13.89"/>
+    <edge id="E4" from="J7" to="J8" numLanes="1" speed="13.89"/>
 </edges>

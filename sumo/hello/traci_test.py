@@ -1,13 +1,21 @@
+# traci_test.py – WP0: SUMO aus Python starten und Fahrzeuge abfragen (TraCI)
+# Start im Ordner sumo\hello: ..\..\.venv\Scripts\python.exe traci_test.py
+# Quellen: TraCI-Dokumentation https://sumo.dlr.de/docs/TraCI.html
+#          TraCI mit Python https://sumo.dlr.de/docs/TraCI/Interfacing_TraCI_from_Python.html
 
+import sys
 import traci
 
 # 1. SUMO über Python starten
-traci.start([
-    "sumo-gui",
-    "-c",
-    "hello.sumocfg",
-    "--start"
-])
+#    Normal mit Fenster (sumo-gui).
+#    Mit "nogui" ohne Fenster, z. B. für den automatischen Test:
+#    python traci_test.py nogui
+if len(sys.argv) > 1 and sys.argv[1] == "nogui":
+    sumo_befehl = ["sumo", "-c", "hello.sumocfg"]
+else:
+    sumo_befehl = ["sumo-gui", "-c", "hello.sumocfg", "--start"]
+
+traci.start(sumo_befehl)
 
 # 2. Die Simulation 80 Schritte ausführen
 for schritt in range(80):

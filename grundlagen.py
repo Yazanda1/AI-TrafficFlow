@@ -1,3 +1,9 @@
+# grundlagen.py – WP0: Python-Grundlagen (Liste, Funktion, NumPy, CSV)
+# Start im Projektordner: .venv\Scripts\python.exe grundlagen.py
+# Quellen: Python-Tutorial https://docs.python.org/3/tutorial/
+#          csv-Modul https://docs.python.org/3/library/csv.html
+#          NumPy https://numpy.org/doc/stable/ (np.array, np.mean)
+
 import csv
 import numpy as np
 # Anzahl der Fahrzeuge in fünf Messungen

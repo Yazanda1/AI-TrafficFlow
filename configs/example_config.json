@@ -1,0 +1,19 @@
+{
+  "note": "Sample configuration for WP0. Count lines are proposals in pixels (frame size 1280x720). The final lines are decided in WP1.",
+  "videos": [
+    {
+      "name": "verkehr",
+      "file": "verkehr.webm",
+      "sample_frame": 0,
+      "count_line": {"start": [220, 540], "end": [1120, 540]},
+      "source": "Wikimedia Commons, File:Motorway_A40_-_on_bridge_above_the_traffic.webm; recorded by Kathinka Engels, A40 in Dortmund, 6 April 2018, project Sounds of Changes (soundsofchanges.eu); CC BY 4.0"
+    },
+    {
+      "name": "bellevue",
+      "file": "Bellevue_30_35.mp4",
+      "sample_frame": 0,
+      "count_line": {"start": [455, 214], "end": [694, 241]},
+      "source": "City of Bellevue Traffic Video Dataset, https://github.com/City-of-Bellevue/TrafficVideoDataset, file Bellevue_150th_SE38th__2017-09-10_18-08-24.mp4, minutes 30:00-35:00 cut with ffmpeg; made available for research purposes"
+    }
+  ]
+}

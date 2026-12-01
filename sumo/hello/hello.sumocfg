@@ -1,4 +1,4 @@
-
+<!-- hello.sumocfg: first SUMO example (WP0). File structure based on the SUMO tutorial "Hello SUMO": https://sumo.dlr.de/docs/Tutorials/Hello_SUMO.html -->
 <configuration>
     <input>
         <net-file value="hello.net.xml"/>

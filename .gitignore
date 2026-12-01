@@ -17,3 +17,9 @@ results/
 
 # Editor-Einstellungen
 .vscode/
+
+# Lokale Sicherung vor der WP0-Ueberarbeitung (nicht ins Repository)
+_backup_*/
+
+# Von netconvert im Test neu erzeugtes Netz
+documentation/evidence/test_run/hello_rebuilt.net.xml

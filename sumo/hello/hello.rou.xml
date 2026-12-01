@@ -1,4 +1,4 @@
-
+<!-- hello.rou.xml: three cars on the route E3 E4 (edge IDs from hello.net.xml). Route file format: https://sumo.dlr.de/docs/Definition_of_Vehicles%2C_Vehicle_Types%2C_and_Routes.html -->
 <routes>
     <vType
         id="car"
